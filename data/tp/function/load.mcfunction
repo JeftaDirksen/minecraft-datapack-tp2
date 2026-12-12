@@ -1,4 +1,5 @@
-gamerule sendCommandFeedback false
+# Suppress player command feedback
+gamerule send_command_feedback false
 
 # TPA
 scoreboard objectives add tpa-id dummy

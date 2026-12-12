@@ -64,6 +64,7 @@ The datapack includes several configurable elements:
 - Cooldown durations (10 seconds)
 - Message intervals (30 minutes for command reminders)
 - Player ID range (up to 100 players supported)
+- Command feedback is disabled on load. This is a global game rule and affects command feedback from all players.
 
 ## Technical Details
 
