@@ -1,3 +1,5 @@
+gamerule sendCommandFeedback false
+
 # TPA
 scoreboard objectives add tpa-id dummy
 scoreboard objectives add tpa-id-temp dummy
