@@ -20,14 +20,22 @@ scoreboard players reset @a[scores={tpa-accept=1..}] tpa-accept
 execute as @a[scores={tpa-cancel=1..}] run function tp:tpa-cancel
 scoreboard players reset @a[scores={tpa-cancel=1..}] tpa-cancel
 
-# SetHome
+# Set Home
 scoreboard players enable @a tp-sethome
-execute as @a[scores={tp-sethome=1..}] run function tp:sethome
+scoreboard players set @a[scores={tp-sethome=1}] tp-home-confirm 1
+tellraw @a[scores={tp-sethome=1}] ["",{text:"Set your home at your current location? ",color:"yellow"},{text:"[Confirm]",color:"green",bold:true,click_event:{action:"run_command",command:"/trigger tp-sethome set 2"}},{text:" "},{text:"[Cancel]",color:"red",bold:true,click_event:{action:"run_command",command:"/trigger tp-sethome set 3"}}]
+execute as @a[scores={tp-sethome=2,tp-home-confirm=1}] run function tp:sethome
+execute as @a[scores={tp-sethome=3..,tp-home-confirm=1}] run tellraw @s ["",{text:"Setting home cancelled",color:"red"}]
+scoreboard players set @a[scores={tp-sethome=2..}] tp-home-confirm 0
 scoreboard players reset @a[scores={tp-sethome=1..}] tp-sethome
 
 # Set POI
 scoreboard players enable @a tp-setpoi
-execute as @a[scores={tp-setpoi=1..}] run function tp:setpoi
+scoreboard players set @a[scores={tp-setpoi=1}] tp-poi-confirm 1
+tellraw @a[scores={tp-setpoi=1}] ["",{text:"Set your POI at your current location? ",color:"yellow"},{text:"[Confirm]",color:"green",bold:true,click_event:{action:"run_command",command:"/trigger tp-setpoi set 2"}},{text:" "},{text:"[Cancel]",color:"red",bold:true,click_event:{action:"run_command",command:"/trigger tp-setpoi set 3"}}]
+execute as @a[scores={tp-setpoi=2,tp-poi-confirm=1}] run function tp:setpoi
+execute as @a[scores={tp-setpoi=3..,tp-poi-confirm=1}] run tellraw @s ["",{text:"Setting POI cancelled",color:"red"}]
+scoreboard players set @a[scores={tp-setpoi=2..}] tp-poi-confirm 0
 scoreboard players reset @a[scores={tp-setpoi=1..}] tp-setpoi
 
 # POI trigger

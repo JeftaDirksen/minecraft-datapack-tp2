@@ -21,6 +21,7 @@ scoreboard objectives add tp-back-d dummy
 
 # Home
 scoreboard objectives add tp-sethome trigger "Set home"
+scoreboard objectives add tp-home-confirm dummy
 scoreboard objectives add tp-home trigger "Teleport home"
 scoreboard objectives add tp-home-set dummy
 scoreboard objectives add tp-home-x dummy
@@ -30,6 +31,7 @@ scoreboard objectives add tp-home-d dummy
 
 # POI
 scoreboard objectives add tp-setpoi trigger "Set POI"
+scoreboard objectives add tp-poi-confirm dummy
 scoreboard objectives add tp-poi trigger "Teleport to POI"
 scoreboard objectives add tp-poi-set dummy
 scoreboard objectives add tp-poi-x dummy

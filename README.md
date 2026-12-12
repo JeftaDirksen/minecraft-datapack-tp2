@@ -36,8 +36,8 @@ All commands are accessed through Minecraft's trigger system. Use `/trigger <com
 - `/trigger tp-poi` - Teleport to your set POI
 - `/trigger tp-spawn` - Teleport to the world spawn
 - `/trigger tp-random` - Teleport to a random location
-- `/trigger tp-sethome` - Set your current location as home
-- `/trigger tp-setpoi` - Set your current location as your POI
+- `/trigger tp-sethome` - Start setting your home; confirm or cancel in chat
+- `/trigger tp-setpoi` - Start setting your POI; confirm or cancel in chat
 - `/trigger tp-back` - Return to your previous location
 
 ### TPA System
