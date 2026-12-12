@@ -25,6 +25,19 @@ scoreboard players enable @a tp-sethome
 execute as @a[scores={tp-sethome=1..}] run function tp:sethome
 scoreboard players reset @a[scores={tp-sethome=1..}] tp-sethome
 
+# Set POI
+scoreboard players enable @a tp-setpoi
+execute as @a[scores={tp-setpoi=1..}] run function tp:setpoi
+scoreboard players reset @a[scores={tp-setpoi=1..}] tp-setpoi
+
+# POI trigger
+scoreboard players enable @a tp-poi
+scoreboard players add @a[scores={tp-poi=1..}] tp-poi-set 0
+execute as @a[scores={tp-poi=1..,tp-poi-set=1,tp-cooldown=1..}] run tellraw @s ["",{text:"Can't do that just yet, wait ",color:"red"},{score:{name:"@s",objective:"tp-cooldown"},color:"red"},{text:" sec.",color:"red"}]
+tellraw @a[scores={tp-poi=1..,tp-poi-set=0}] ["",{text:"No POI set",color:"red"}]
+execute as @a[scores={tp-poi=1..,tp-poi-set=1,tp-cooldown=0}] run function tp:poi
+scoreboard players reset @a[scores={tp-poi=1..}] tp-poi
+
 # Home trigger
 scoreboard players enable @a tp-home
 scoreboard players add @a[scores={tp-home=1..}] tp-home-set 0

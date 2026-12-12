@@ -28,6 +28,15 @@ scoreboard objectives add tp-home-y dummy
 scoreboard objectives add tp-home-z dummy
 scoreboard objectives add tp-home-d dummy
 
+# POI
+scoreboard objectives add tp-setpoi trigger "Set POI"
+scoreboard objectives add tp-poi trigger "Teleport to POI"
+scoreboard objectives add tp-poi-set dummy
+scoreboard objectives add tp-poi-x dummy
+scoreboard objectives add tp-poi-y dummy
+scoreboard objectives add tp-poi-z dummy
+scoreboard objectives add tp-poi-d dummy
+
 # Spawn
 scoreboard objectives add tp-spawn trigger "Teleport to spawn"
 

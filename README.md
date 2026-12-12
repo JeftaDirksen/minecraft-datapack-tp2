@@ -7,6 +7,7 @@ A comprehensive teleportation datapack for Minecraft Java Edition that adds vari
 ### Core Teleportation Commands
 - **TPA (Teleport to Player)**: Request to teleport to another online player
 - **Home**: Set a home location and teleport back to it
+- **Point of Interest (POI)**: Save a location and teleport back to it
 - **Spawn**: Teleport to the world spawn point
 - **Random**: Teleport to a random location in the world
 - **Back**: Return to your previous location after teleporting
@@ -32,9 +33,11 @@ All commands are accessed through Minecraft's trigger system. Use `/trigger <com
 - `/trigger tp-show` - Display the list of available commands
 - `/trigger tpa` - Initiate a teleport request to another player
 - `/trigger tp-home` - Teleport to your set home location
+- `/trigger tp-poi` - Teleport to your set POI
 - `/trigger tp-spawn` - Teleport to the world spawn
 - `/trigger tp-random` - Teleport to a random location
 - `/trigger tp-sethome` - Set your current location as home
+- `/trigger tp-setpoi` - Set your current location as your POI
 - `/trigger tp-back` - Return to your previous location
 
 ### TPA System
@@ -73,6 +76,7 @@ The datapack includes several configurable elements:
 
 - **Commands not working**: Ensure the datapack is properly installed and reloaded
 - **No home set**: Use `/trigger tp-sethome` before trying to teleport home
+- **No POI set**: Use `/trigger tp-setpoi` before trying to teleport to your POI
 - **Cooldown messages**: Wait for the cooldown to expire
 - **TPA not working**: Check that the target player is online and accepting requests
 
