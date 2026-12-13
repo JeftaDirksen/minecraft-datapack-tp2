@@ -6,3 +6,4 @@ scoreboard players set @s[nbt={Dimension:"minecraft:the_nether"}] tp-home-d -1
 scoreboard players set @s[nbt={Dimension:"minecraft:the_end"}] tp-home-d 1
 scoreboard players set @s tp-home-set 1
 tellraw @s ["",{text:"Your home has been set",color:"green"}]
+function tp:sound-confirm

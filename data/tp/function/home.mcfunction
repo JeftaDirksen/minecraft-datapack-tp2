@@ -27,3 +27,4 @@ execute at @s align xyz run tp @s ~.5 ~.5 ~.5
 
 scoreboard players set @s tp-cooldown 10
 tellraw @s ["",{text:"Teleported home (",color:"green"},{text:"Go back",color:"yellow",bold:true,click_event:{action:"run_command",command:"/trigger tp-back"}},{text:")",color:"green"}]
+function tp:sound-teleport

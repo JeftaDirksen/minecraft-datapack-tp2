@@ -8,3 +8,4 @@ tellraw @s ["",{text:"Teleport to random",color:"yellow",bold:true,click_event:{
 tellraw @s ["",{text:""}]
 tellraw @s ["",{text:"Set home",color:"gold",bold:true,click_event:{action:"run_command",command:"/trigger tp-sethome"}},{text:" Set your home at current position",color:"green"}]
 tellraw @s ["",{text:"Set POI",color:"gold",bold:true,click_event:{action:"run_command",command:"/trigger tp-setpoi"}},{text:" Set your point of interest at current position",color:"green"}]
+function tp:sound-click

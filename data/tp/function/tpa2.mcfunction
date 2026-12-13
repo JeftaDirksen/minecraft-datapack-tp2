@@ -5,3 +5,4 @@ tellraw @a[tag=tpa-target] ["",{text:"Player ",color:"green"},{selector:"@a[tag=
 scoreboard players enable @a[tag=tpa-source] tpa-cancel
 scoreboard players enable @a[tag=tpa-target] tpa-accept
 schedule function tp:tpa-expire 30s
+function tp:sound-click
